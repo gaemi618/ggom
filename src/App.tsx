@@ -39,7 +39,6 @@ const PERSONNEL = [
     id: 'gamin',
     name: '김가민',
     role: '경호실장',
-    team: '천무보안 본부',
     age: 32,
     gender: '♀',
     nationality: '한국인',
@@ -53,7 +52,6 @@ const PERSONNEL = [
     id: 'kitsumi',
     name: '키츠미',
     role: '나찰팀 팀장',
-    team: '나찰팀',
     age: 27,
     gender: '♀',
     nationality: '일본인',
@@ -67,7 +65,6 @@ const PERSONNEL = [
     id: 'sorian',
     name: '소리안',
     role: '나찰팀 신입 경호원',
-    team: '나찰팀',
     age: 22,
     gender: '♀',
     nationality: '한국 호주 혼혈인',
@@ -81,7 +78,6 @@ const PERSONNEL = [
     id: 'suhwan',
     name: '도수환',
     role: '야차팀 팀장',
-    team: '야차팀',
     age: 32,
     gender: '♂',
     nationality: '한국인',
@@ -95,7 +91,6 @@ const PERSONNEL = [
     id: 'salvatore',
     name: '살바토레',
     role: '야차팀 경호원',
-    team: '야차팀',
     age: 22,
     gender: '♂',
     nationality: '한국계 이탈리아인',
@@ -147,10 +142,6 @@ function PersonCard({ person }: { person: typeof PERSONNEL[0], key?: string }) {
         </div>
         
         <div className="space-y-3 mb-6">
-          <div className="flex justify-between border-b border-neutral-800 pb-2">
-            <span className="text-neutral-500 text-sm">팀</span>
-            <span className="text-neutral-300 text-sm font-medium">{person.team}</span>
-          </div>
           <div className="flex justify-between border-b border-neutral-800 pb-2">
             <span className="text-neutral-500 text-sm">성별/나이</span>
             <span className="text-neutral-300 text-sm font-medium">{person.gender} / {person.age}세</span>
